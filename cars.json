@@ -1,0 +1,6 @@
+[
+  { "name": "Toyota Corolla", "year": 2022, "price": 25000, "color": "White" },
+  { "name": "Honda Civic", "year": 2023, "price": 28000, "color": "Black" },
+  { "name": "Suzuki Swift", "year": 2021, "price": 18000, "color": "Red" },
+  { "name": "Toyota Fortuner", "year": 2024, "price": 45000, "color": "Silver" }
+]
